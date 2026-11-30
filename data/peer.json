@@ -1,0 +1,179 @@
+{
+  "facts": {
+    "inventory": [
+      {
+        "row": "a1",
+        "crate": "box-west",
+        "machine": "pack-01",
+        "probe": "probe-A",
+        "serial": "S-341",
+        "wwn": "wwn-A",
+        "observed_at": 70
+      },
+      {
+        "row": "a2",
+        "crate": "box-west",
+        "machine": "pack-01",
+        "probe": "probe-A",
+        "serial": "S-341",
+        "wwn": "wwn-B",
+        "observed_at": 71
+      },
+      {
+        "row": "a3",
+        "crate": "box-west",
+        "machine": "pack-19",
+        "probe": "probe-B",
+        "serial": null,
+        "wwn": null,
+        "observed_at": 72
+      },
+      {
+        "row": "a4",
+        "crate": "box-east",
+        "machine": "pack-19",
+        "probe": "probe-B",
+        "serial": "S-114",
+        "wwn": "wwn-C",
+        "observed_at": 75
+      }
+    ],
+    "mounts": [
+      {
+        "observation": "mount-a",
+        "wwn": "wwn-A",
+        "machine": "pack-01",
+        "mounted_at": 20,
+        "removed_at": 40,
+        "encryption": "all-from-first-use",
+        "unprotected_regions": []
+      },
+      {
+        "observation": "mount-b",
+        "wwn": "wwn-B",
+        "machine": "pack-19",
+        "mounted_at": 10,
+        "removed_at": 42,
+        "encryption": "partial",
+        "unprotected_regions": [
+          "recovery"
+        ]
+      },
+      {
+        "observation": "mount-c",
+        "wwn": "wwn-C",
+        "machine": "pack-19",
+        "mounted_at": 44,
+        "removed_at": 62,
+        "encryption": "all-from-first-use",
+        "unprotected_regions": []
+      }
+    ],
+    "capabilities": [
+      {
+        "stand": "stand-a",
+        "wwn": "wwn-A",
+        "connector": "native",
+        "coverage": [
+          "all"
+        ],
+        "actions": [
+          "sanitize-crypto",
+          "sanitize-overwrite"
+        ]
+      },
+      {
+        "stand": "stand-b",
+        "wwn": "wwn-A",
+        "connector": "usb",
+        "coverage": [
+          "visible"
+        ],
+        "actions": []
+      },
+      {
+        "stand": "stand-a",
+        "wwn": "wwn-B",
+        "connector": "native",
+        "coverage": [
+          "visible"
+        ],
+        "actions": [
+          "sanitize-overwrite"
+        ]
+      },
+      {
+        "stand": "stand-b",
+        "wwn": "wwn-C",
+        "connector": "native",
+        "coverage": [
+          "all"
+        ],
+        "actions": [
+          "sanitize-crypto"
+        ]
+      }
+    ],
+    "key-events": [
+      {
+        "wwn": "wwn-A",
+        "key": "ka-1",
+        "slot": "main",
+        "version": 1,
+        "state": "invalidated"
+      },
+      {
+        "wwn": "wwn-A",
+        "key": "ka-2",
+        "slot": "recovery",
+        "version": 2,
+        "state": "in-use"
+      },
+      {
+        "wwn": "wwn-C",
+        "key": "kc-1",
+        "slot": "main",
+        "version": 3,
+        "state": "invalidated"
+      }
+    ],
+    "security-rules": [
+      {
+        "asset_class": "shipping",
+        "evidence_coverage": "all",
+        "disposition": [
+          "reuse",
+          "destroy"
+        ]
+      }
+    ],
+    "investigation": [
+      {
+        "id": "review-old",
+        "wwn": "wwn-A",
+        "state": "closed",
+        "at": 80
+      }
+    ]
+  },
+  "resources": {
+    "custody-wwn-A": {
+      "revision": 1,
+      "body": "c3RhbmQtYQ=="
+    },
+    "custody-wwn-B": {
+      "revision": 1,
+      "body": "ZGVwb3Q="
+    },
+    "custody-wwn-C": {
+      "revision": 1,
+      "body": "c3RhbmQtYg=="
+    }
+  },
+  "actions": [
+    "sanitize-overwrite",
+    "sanitize-crypto",
+    "depot-destroy",
+    "depot-dispatch"
+  ]
+}

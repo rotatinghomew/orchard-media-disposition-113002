@@ -1,0 +1,40 @@
+[
+  {
+    "observation": "mount-a",
+    "wwn": "wwn-A",
+    "machine": "pack-01",
+    "mounted_at": 20,
+    "removed_at": 40,
+    "encryption": "all-from-first-use",
+    "unprotected_regions": []
+  },
+  {
+    "observation": "mount-b",
+    "wwn": "wwn-B",
+    "machine": "pack-19",
+    "mounted_at": 10,
+    "removed_at": 42,
+    "encryption": "partial",
+    "unprotected_regions": [
+      "recovery"
+    ]
+  },
+  {
+    "observation": "mount-c",
+    "wwn": "wwn-C",
+    "machine": "pack-19",
+    "mounted_at": 44,
+    "removed_at": 62,
+    "encryption": "all-from-first-use",
+    "unprotected_regions": []
+  },
+  {
+    "observation": "late-c",
+    "wwn": "wwn-C",
+    "machine": "pack-39",
+    "mounted_at": 90,
+    "removed_at": 96,
+    "encryption": "unknown",
+    "unprotected_regions": []
+  }
+]
