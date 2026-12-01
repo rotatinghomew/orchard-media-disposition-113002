@@ -9,4 +9,5 @@ build/
 coverage/
 __pycache__/
 *.py[cod]
+data/service-state.json
 .DS_Store
